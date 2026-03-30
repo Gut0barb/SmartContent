@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotebookLM Dashboard — Sustentabilidade na Remediação</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+    <style>
+        :root {
+            --bg: #F8FAF5;
+            --surface: #FFFFFF;
+            --text: #1B3A1F;
+            --text-muted: #6B7280;
+            --primary: #2E7D32;
+            --secondary: #F57F17;
+            --accent: #1565C0;
+            --gradient: linear-gradient(135deg, #2E7D32, #66BB6A);
+            --card-shadow: 0 4px 20px rgba(0,0,0,0.06);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Inter, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .brand-header {
+            text-align: center;
+            padding: 1.5rem 2rem;
+            background: var(--surface);
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            width: 100%;
+            max-width: 1200px;
+            border-top: 4px solid #2E7D32;
+        }
+        .brand-name {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .brand-header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.4rem;
+        }
+        .brand-header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 1200px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            background-color: #2E7D32;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            max-width: 1200px;
+            width: 100%;
+        }
+        .card {
+            background: var(--surface);
+            padding: 1.75rem;
+            border-radius: 16px;
+            box-shadow: var(--card-shadow);
+            overflow: auto;
+            border: 1px solid #2E7D3222;
+        }
+        .card h2 {
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--primary);
+            border-bottom: 2px solid #F57F1744;
+            padding-bottom: 0.75rem;
+            margin-bottom: 1.25rem;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+        }
+        .study-guide h3 { color: var(--secondary); margin: 1.25rem 0 0.5rem; font-size: 0.95rem; }
+        .study-guide ul { padding-left: 1.25rem; margin-bottom: 0.75rem; }
+        .study-guide li { margin-bottom: 0.4rem; line-height: 1.6; color: var(--text); font-size: 0.9rem; }
+        .study-guide p { color: var(--text); font-size: 0.9rem; line-height: 1.6; margin-bottom: 0.5rem; }
+        .study-guide strong { color: var(--primary); }
+        .footer {
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            padding: 1rem;
+        }
+        @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="brand-header">
+        <p class="brand-name">Verdi Educação · Capacitação Ambiental & HSE</p>
+        <h1>Dashboard de Conhecimento</h1>
+        <p>Tema: <strong style="color: var(--secondary);">Sustentabilidade na Remediação</strong></p>
+    </div>
+
+    <img src="https://pollinations.ai/p/A%20highly%20detailed%2C%20cinematic%20corporate%20or%20scientific%20diagram%20background%20visualizing%20Sustentabilidade%20na%20Remedia%C3%A7%C3%A3o%2C%20elegant%2C%20professional%2C%20soft%20lighting%2C%20high%20quality.%20Environmental%20education%20aesthetic%2C%20forest%20green%20and%20warm%20amber%20color%20palette%2C%20bright%20and%20optimistic%20atmosphere%2C%20nature-inspired%20textures%2C%20clean%20modern%20design%2C%20educational%20and%20approachable%20tone%2C%20soft%20lighting?width=1200&height=400&nologo=true"
+         onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80';"
+         alt="Imagem gerada por IA para o tema Sustentabilidade na Remediação"
+         class="hero-image">
+
+    <div class="grid">
+        <div class="card study-guide">
+            <h2>📚 Guia de Estudos e Insights</h2>
+            <h3>🚀 Guia de Estudo: Sustentabilidade na Remediação de Áreas Contaminadas</h3>
+
+<p>
+    O gerenciamento de áreas contaminadas é um tema crítico para a saúde ambiental e humana. A abordagem tradicional de remediação tem evoluído, integrando cada vez mais os princípios da sustentabilidade para garantir soluções mais eficazes e responsáveis a longo prazo.
+</p>
+
+<h3>🌱 Os Pilares da Sustentabilidade na Remediação</h3>
+
+<p>
+    A remediação sustentável não foca apenas na limpeza do local, mas considera um espectro mais amplo de impactos. Para ser verdadeiramente sustentável, qualquer projeto de remediação deve equilibrar três pilares fundamentais:
+</p>
+<ul>
+    <li><strong>Pilar Ambiental:</strong></li>
+    <ul>
+        <li>Redução do consumo de recursos naturais (água, energia, matérias-primas).</li>
+        <li>Minimização da geração de resíduos e emissões de gases de efeito estufa.</li>
+        <li>Proteção da biodiversidade e dos ecossistemas.</li>
+        <li>Prevenção da poluição secundária durante o processo de remediação.</li>
+    </ul>
+    <li><strong>Pilar Social:</strong></li>
+    <ul>
+        <li>Proteção da saúde e segurança dos trabalhadores e da comunidade local.</li>
+        <li>Envolvimento e comunicação transparente com as partes interessadas.</li>
+        <li>Geração de oportunidades de emprego e desenvolvimento local.</li>
+        <li>Promoção da justiça ambiental e equidade no acesso aos benefícios da recuperação.</li>
+    </ul>
+    <li><strong>Pilar Econômico:</strong></li>
+    <ul>
+        <li>Otimização de custos a longo prazo (não apenas custos iniciais).</li>
+        <li>Aumento do valor do terreno remediado e do desenvolvimento econômico na região.</li>
+        <li>Inovação e uso de tecnologias mais eficientes e duradouras.</li>
+        <li>Avaliação do custo-benefício que inclua externalidades ambientais e sociais.</li>
+    </ul>
+</ul>
+
+<h3>⚖️ O Melhor Balanço Benefício-Custo na Remediação Sustentável</h3>
+
+<p>
+    A remediação sustentável busca o <strong>melhor balanço benefício-custo</strong>. Isso significa ir além da simples análise financeira e incorporar todos os impactos positivos e negativos (ambientais, sociais e econômicos) ao longo do ciclo de vida do projeto.
+</p>
+<ul>
+    <li><strong>Benefício:</strong> Representa não apenas a redução da contaminação, mas também a melhoria da qualidade de vida da comunidade, a recuperação de ecossistemas, a criação de valor social e a resiliência ambiental.</li>
+    <li><strong>Custo:</strong> Inclui não só o investimento financeiro direto, mas também os custos ambientais (ex: pegada de carbono, consumo de água) e os custos sociais (ex: impactos na saúde, deslocamento de comunidades) que podem surgir do processo de remediação.</li>
+</ul>
+<p>
+    Portanto, uma solução verdadeiramente sustentável é aquela que maximiza os benefícios para o meio ambiente e a sociedade, minimizando os custos e impactos negativos em todas as esferas, garantindo a viabilidade e a aceitação do projeto a longo prazo.
+</p>
+        </div>
+        <div class="card">
+            <h2>🧠 Mapa Mental do Conteúdo</h2>
+            <div class="mermaid">
+graph TD
+A["Sustentabilidade na Remediaca"] --> B["Gerenciamento Areas Contaminadas"]
+B --> C["Pilar Ambiental"]
+B --> D["Pilar Social"]
+B --> E["Pilar Economico"]
+A --> F["Busca Melhor Balanco Beneficio Custo"]
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Gerado pela IA Verdi · Verdi Educação · verdieducacao.com.br
+    </div>
+    <script>
+        mermaid.initialize({
+            startOnLoad: true,
+            theme: 'base',
+            securityLevel: 'loose',
+            themeVariables: {
+                primaryColor: '#C8E6C9',
+                primaryTextColor: '#1B3A1F',
+                primaryBorderColor: '#2E7D32',
+                lineColor: '#388E3C',
+                fontFamily: 'Inter, sans-serif'
+            }
+        });
+    </script>
+</body>
+</html>

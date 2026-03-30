@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NotebookLM Dashboard - A Inteligência Artificial no mercado financeiro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --surface: #ffffff;
+            --text: #1e293b;
+            --primary: #6366f1;
+            --primary-glow: rgba(99, 102, 241, 0.2);
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            align-items: center;
+        }
+        .header {
+            text-align: center;
+            max-width: 800px;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(to right, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-image {
+            width: 100%;
+            max-width: 1200px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            background-color: #ddd;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1300px;
+            width: 100%;
+        }
+        .card {
+            background: var(--surface);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            overflow: auto;
+        }
+        .card h2 {
+            margin-top: 0;
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary-glow);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+            font-family: 'Inter', sans-serif !important;
+        }
+        /* Estilos do Study Guide injetado */
+        .study-guide h3 { color: #475569; margin-top: 1.5rem; }
+        .study-guide ul { padding-left: 1.5rem; margin-bottom: 1rem; }
+        .study-guide li { margin-bottom: 0.5rem; line-height: 1.6; color: #334155; }
+        
+        @media (max-width: 1000px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+    <script>
+        mermaid.initialize({ 
+            startOnLoad: true, 
+            theme: 'base', 
+            themeVariables: { 
+                primaryColor: '#e0e7ff', 
+                primaryTextColor: '#1e293b', 
+                primaryBorderColor: '#818cf8', 
+                lineColor: '#94a3b8',
+                fontFamily: 'Inter, sans-serif'
+            } 
+        });
+    </script>
+</head>
+<body>
+
+    <div class="header">
+        <h1>NotebookLM: Visão Geral e Mapa Mental</h1>
+        <p>Dashboard de Conhecimento Gerado pela IA Verdi para o tema: <strong>A Inteligência Artificial no mercado financeiro</strong></p>
+    </div>
+
+    <!-- Imagem de Capa Gerada por IA -->
+    <img src="https://image.pollinations.ai/prompt/A%20highly%20detailed%2C%20cinematic%20corporate%20or%20scientific%20diagram%20background%20visualizing%20A%20Intelig%C3%AAncia%20Artificial%20no%20mercado%20financeiro%2C%20elegant%2C%20blue%20and%20green%20tones%2C%20bright%2C%20soft%20lighting?width=1200&height=400&nologo=true" alt="Imagem de Capa Gerada para o Tema" class="hero-image">
+
+    <div class="grid">
+        <div class="card study-guide">
+            <h2>📚 Guia de Estudos e Insights</h2>
+            <h3>Guia de Estudos: A IA no Mercado Financeiro 🚀</h3>
+<p>A Inteligência Artificial (IA) <strong>transformou a maneira como bancos e corretoras operam</strong>, trazendo inovações significativas em diversas frentes:</p>
+<ul>
+    <li><strong>Detecção de Fraudes 🚨:</strong> Algoritmos de IA processam <em>milhões de transações por segundo</em> para identificar e prevenir fraudes em tempo real. Segurança e agilidade!</li>
+    <li><strong>Análise de Risco de Crédito 📊:</strong> Similarmente, a IA permite uma análise de risco de crédito mais rápida e precisa, auxiliando nas tomadas de decisão financeiras.</li>
+    <li><strong>Robôs de Investimento (Robo-advisors) 🤖:</strong> Estes robôs <strong>democratizaram o acesso</strong> a portfólios diversificados, tornando-os disponíveis para <strong>pequenos investidores</strong>.</li>
+    <li><strong>Fundos Quantitativos 📈:</strong> Utilizam <em>machine learning</em> para identificar padrões complexos e executar <strong>negociações de alta frequência (HFT)</strong> no mercado de ações, otimizando estratégias de investimento.</li>
+</ul>
+<p>A IA trouxe mais <strong>eficiência, acessibilidade e inteligência</strong> para o setor financeiro! ✨</p>
+        </div>
+        
+        <div class="card">
+            <h2>🧠 Mapa Mental do Artigo</h2>
+            <div class="mermaid">
+graph TD
+    A[Inteligência Artificial no Mercado Financeiro] --> B{Transformação Operacional}
+    B --> C[Bancos e Corretoras]
+
+    C --> D1[Detecção de Fraudes]
+    D1 --> D1a[Em tempo real]
+    D1a --> D1b[Algoritmos processam milhões de transações/s]
+
+    C --> D2[Análise de Risco de Crédito]
+    D2 --> D2a[Algoritmos processam milhões de transações/s]
+
+    B --> E1[Robôs de Investimento (Robo-advisors)]
+    E1 --> E1a[Democratizam acesso a portfólios diversificados]
+    E1a --> E1b[Para pequenos investidores]
+
+    B --> E2[Fundos Quantitativos]
+    E2 --> E2a[Utilizam Machine Learning]
+    E2a --> E2b[Identificar Padrões]
+    E2b --> E2c[Executar Negociações de Alta Frequência (HFT)]
+    E2c --> E2d[No mercado de ações]
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

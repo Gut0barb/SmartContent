@@ -1,0 +1,15 @@
+{
+  "id": "inteligencia_verdi",
+  "name": "Inteligência Verdi",
+  "tokens": {
+    "primary": "#2bca77",
+    "secondary": "#10310a"
+  },
+  "visual_description": "Estilo tecnológico e corporativo SaaS. Cores azuis profundas e teal elétrico. Visual moderno, minimalista e focado em inteligência de dados.",
+  "assets": [
+    {
+      "filename": "Captura de Tela 2026-03-29 às 18.54.41.png",
+      "type": "reference"
+    }
+  ]
+}

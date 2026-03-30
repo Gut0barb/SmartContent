@@ -1,0 +1,29 @@
+INFO:     Will watch for changes in these directories: ['/Users/gutobarbosa/Documents/Videos_HeyGen_NotebookLM/verdi-orchestrator/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [24681] using StatReload
+DEBUG: GEMINI_API_KEY loaded: AIza
+DEBUG: FastAPI app initialized
+INFO:     Started server process [24683]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+DEBUG: GEMINI_API_KEY loaded: AIza
+DEBUG: FastAPI app initialized
+DEBUG: GEMINI_API_KEY loaded: AIza
+DEBUG: FastAPI app initialized
+Generating script for theme: Gestão de Resíduos Sólidos
+INFO:     127.0.0.1:65329 - "POST /api/generate_script HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65344 - "OPTIONS /api/orchestrate HTTP/1.1" 200 OK
+Orchestrating request for theme: aula sobre sustentabilidade na remediacao
+
+-> Using Custom/Reviewed Script from Frontend...
+-> Calling HeyGen API and Parsing Multiple Scripts...
+-> Calling NotebookLM...
+[NotebookLM] Ingerindo artigo sobre aula sobre sustentabilidade na remediacao
+ para gerar Dashboard Visual...
+-> Packaging Output ZIP...
+INFO:     127.0.0.1:65344 - "POST /api/orchestrate HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24683]
+INFO:     Stopping reloader process [24681]

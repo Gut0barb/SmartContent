@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-genai
+requests
+python-jose[cryptography]
+python-dotenv

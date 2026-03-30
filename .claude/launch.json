@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "notebooklm-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-l", "7788", "/Users/gutobarbosa/Documents/Videos_HeyGen_NotebookLM/verdi-orchestrator"],
+      "port": 7788
+    }
+  ]
+}

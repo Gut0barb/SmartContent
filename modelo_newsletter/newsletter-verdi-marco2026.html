@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Newsletter Verdi – Abril de 2026</title>
+  <!--[if mso]>
+  <noscript>
+    <xml>
+      <o:OfficeDocumentSettings>
+        <o:PixelsPerInch>96</o:PixelsPerInch>
+      </o:OfficeDocumentSettings>
+    </xml>
+  </noscript>
+  <![endif]-->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+    body, table, td, p, a { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; outline: none; text-decoration: none; }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #e8f5e2;
+      font-family: 'Nunito', Arial, sans-serif;
+    }
+
+    .email-wrapper {
+      width: 100%;
+      background-color: #e8f5e2;
+      padding: 30px 0;
+    }
+
+    .email-container {
+      max-width: 780px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      background-color: #c8e6b0;
+      padding: 28px 32px 20px 32px;
+      position: relative;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 6px;
+    }
+
+    .header-title {
+      font-size: 26px;
+      font-weight: 900;
+      color: #1a4a2e;
+      margin: 0 0 4px 0;
+      line-height: 1.2;
+    }
+
+    .header-subtitle {
+      font-size: 13px;
+      color: #3a6e3a;
+      margin: 0;
+      font-weight: 400;
+    }
+
+    .logo-area {
+      text-align: right;
+    }
+
+    .logo-circle {
+      width: 52px;
+      height: 52px;
+      background-color: #1a4a2e;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+    }
+
+    .logo-text {
+      font-size: 11px;
+      font-weight: 800;
+      color: #1a4a2e;
+      text-align: center;
+      display: block;
+    }
+
+    .logo-domain {
+      font-size: 9px;
+      color: #5a8a5a;
+      display: block;
+      text-align: center;
+    }
+
+    /* ===== DATE BAR ===== */
+    .date-bar {
+      background-color: #ffffff;
+      text-align: center;
+      padding: 10px 32px;
+      border-bottom: 2px solid #d4edba;
+    }
+
+    .date-bar p {
+      font-size: 13px;
+      font-weight: 700;
+      color: #3a6e3a;
+      margin: 0;
+      letter-spacing: 0.04em;
+    }
+
+    /* ===== HEADLINE ARTICLE ===== */
+    .headline-article {
+      background-color: #ffffff;
+      padding: 24px 32px 20px 32px;
+      border-bottom: 2px solid #d4edba;
+    }
+
+    .article-category {
+      display: inline-block;
+      background-color: #1a4a2e;
+      color: #a8e063;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 3px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .article-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #1a4a2e;
+      line-height: 1.4;
+      text-align: center;
+      margin: 0 0 20px 0;
+    }
+
+    /* ===== SECTION BLOCK ===== */
+    .section-block {
+      padding: 20px 32px;
+      border-bottom: 1px solid #e8f5e2;
+    }
+
+    .section-block:last-child {
+      border-bottom: none;
+    }
+
+    .section-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #1a4a2e;
+      margin: 0 0 14px 0;
+    }
+
+    /* Two-column layout */
+    .two-col {
+      display: table;
+      width: 100%;
+      border-spacing: 0;
+    }
+
+    .col-text {
+      display: table-cell;
+      vertical-align: top;
+      width: 55%;
+      padding-right: 16px;
+    }
+
+    .col-image {
+      display: table-cell;
+      vertical-align: top;
+      width: 45%;
+    }
+
+    .col-image img {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+    }
+
+    .section-body {
+      font-size: 13px;
+      color: #3a4a3a;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .list-item {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 9px;
+      font-size: 13px;
+      color: #3a4a3a;
+      line-height: 1.55;
+    }
+
+    .list-number {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      background-color: #1a4a2e;
+      color: white;
+      border-radius: 50%;
+      font-size: 11px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    /* ===== HIGHLIGHT BOX ===== */
+    .highlight-box {
+      background-color: #f0f9e8;
+      border-left: 4px solid #4caf50;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 16px;
+      margin: 16px 0 0 0;
+    }
+
+    .highlight-box p {
+      font-size: 13px;
+      color: #2d5a2d;
+      margin: 0;
+      line-height: 1.6;
+      font-weight: 600;
+    }
+
+    /* ===== FOOTER CTA ===== */
+    .footer-cta {
+      background-color: #c8e6b0;
+      padding: 22px 32px;
+      text-align: center;
+    }
+
+    .footer-cta p {
+      font-size: 15px;
+      font-weight: 800;
+      color: #1a4a2e;
+      margin: 0 0 6px 0;
+    }
+
+    .footer-cta a {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1a6b3a;
+      text-decoration: underline;
+    }
+
+    /* ===== FOOTER INFO ===== */
+    .footer-info {
+      background-color: #1a4a2e;
+      padding: 16px 32px;
+      text-align: center;
+    }
+
+    .footer-info p {
+      font-size: 11px;
+      color: #a8e063;
+      margin: 0 0 4px 0;
+    }
+
+    .footer-info a {
+      color: #a8e063;
+      text-decoration: none;
+    }
+
+    /* Decorative leaf accent */
+    .leaf-accent {
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Responsive */
+    @media only screen and (max-width: 600px) {
+      .email-container { border-radius: 0 !important; }
+      .header, .section-block, .footer-cta, .footer-info { padding-left: 20px !important; padding-right: 20px !important; }
+      .two-col { display: block !important; }
+      .col-text, .col-image { display: block !important; width: 100% !important; padding-right: 0 !important; }
+      .col-image { margin-top: 14px; }
+    }
+  </style>
+</head>
+<body>
+<div class="email-wrapper">
+<table width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center" style="padding: 30px 16px;">
+
+  <!-- CONTAINER -->
+  <table class="email-container" width="780" cellpadding="0" cellspacing="0" border="0" style="max-width:780px; width:100%; background:#ffffff; border-radius:12px; overflow:hidden; box-shadow:0 4px 24px rgba(0,0,0,0.10);">
+
+    <!-- ===== HEADER ===== -->
+    <tr>
+      <td style="background-color:#c8e6b0; padding:28px 32px 20px 32px;">
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="vertical-align:top;">
+              <p style="font-family:'Nunito',Arial,sans-serif; font-size:28px; font-weight:900; color:#1a4a2e; margin:0 0 5px 0; line-height:1.1;">Newsletter Verdi</p>
+              <p style="font-family:'Nunito',Arial,sans-serif; font-size:13px; color:#3a6e3a; margin:0; font-weight:400;">Acompanhe as novidades do mercado ambiental</p>
+            </td>
+            <td style="vertical-align:top; text-align:right; width:160px;">
+              <img src="https://static.wixstatic.com/media/e49aa9_b671c2a66c734683bcc808e121b2da90~mv2.png/v1/crop/x_0,y_123,w_1875,h_847/fill/w_151,h_68,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo-verdi-site.png" alt="Verdi" width="151" height="68" style="display:inline-block; border:0; outline:none; text-decoration:none;" />
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- ===== DATE BAR ===== -->
+    <tr>
+      <td style="background-color:#ffffff; text-align:center; padding:10px 32px; border-bottom:2px solid #d4edba;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:13px; font-weight:700; color:#3a6e3a; margin:0; letter-spacing:0.04em;">Edição 02/2026 - Abril de 2026</p>
+      </td>
+    </tr>
+
+    <!-- ===== HEADLINE ===== -->
+    <tr>
+      <td style="background-color:#ffffff; padding:24px 32px 8px 32px; text-align:center;">
+        <span style="display:inline-block; background-color:#1a4a2e; color:#a8e063; font-family:'Nunito',Arial,sans-serif; font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:0.1em; padding:4px 14px; border-radius:999px; margin-bottom:14px;">📰 Norma em Destaque</span>
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:17px; font-weight:800; color:#1a4a2e; line-height:1.45; margin:0 0 6px 0; text-align:center;">
+          Atualização da ABNT NBR 15495-2
+        </p>
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:14px; font-weight:700; color:#2d6e47; line-height:1.45; margin:0 0 20px 0; text-align:center;">
+          Poços de monitoramento de águas subterrâneas em aquíferos granulares — Parte 2: Desenvolvimento (08/01/2026)
+        </p>
+      </td>
+    </tr>
+
+    <!-- ===== SECTION 1: Principais Mudanças ===== -->
+    <tr>
+      <td style="padding:4px 32px 22px 32px;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:15px; font-weight:800; color:#1a4a2e; margin:0 0 14px 0;">Quais são as principais mudanças?</p>
+
+        <!-- Two columns: list + image -->
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="vertical-align:top;">
+
+              <!-- Item 1 -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:10px;">
+                <tr>
+                  <td style="vertical-align:top; width:22px; text-align:justify;">
+                    <div style="width:20px; height:20px; background-color:#1a4a2e; border-radius:50%; text-align:center; line-height:20px;">
+                      <span style="font-family:Arial,sans-serif; font-size:11px; font-weight:700; color:#ffffff;">1</span>
+                    </div>
+                  </td>
+                  <td style="vertical-align:top; padding-left:8px;">
+                    <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0; line-height:1.55;">O objetivo do desenvolvimento é a <strong>garantia de representatividade</strong> do aquífero;</p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Item 2 -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:10px;">
+                <tr>
+                  <td style="vertical-align:top; width:22px;">
+                    <div style="width:20px; height:20px; background-color:#1a4a2e; border-radius:50%; text-align:center; line-height:20px;">
+                      <span style="font-family:Arial,sans-serif; font-size:11px; font-weight:700; color:#ffffff;">2</span>
+                    </div>
+                  </td>
+                  <td style="vertical-align:top; padding-left:8px;">
+                    <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0; line-height:1.55;">A <strong>turbidez</strong> passa a ser mais um indicador técnico e não o único critério avaliado;</p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Item 3 -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:10px;">
+                <tr>
+                  <td style="vertical-align:top; width:22px; text-align:justify;">
+                    <div style="width:20px; height:20px; background-color:#1a4a2e; border-radius:50%; text-align:center; line-height:20px;">
+                      <span style="font-family:Arial,sans-serif; font-size:11px; font-weight:700; color:#ffffff;">3</span>
+                    </div>
+                  </td>
+                  <td style="vertical-align:top; padding-left:8px; text-align:justify;">
+                    <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0; line-height:1.55;">A <strong>seleção do método</strong> precisa ser tecnicamente justificada;</p>
+                  </td>
+                </tr>
+              </table>
+
+              <!-- Item 4 -->
+              <table cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="vertical-align:top; width:22px; text-align:justify;">
+                    <div style="width:20px; height:20px; background-color:#1a4a2e; border-radius:50%; text-align:center; line-height:20px;">
+                      <span style="font-family:Arial,sans-serif; font-size:11px; font-weight:700; color:#ffffff;">4</span>
+                    </div>
+                  </td>
+                  <td style="vertical-align:top; padding-left:8px; text-align:justify;">
+                    <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0; line-height:1.55;">As <strong>vazões</strong> utilizadas precisam ser controladas, progressivas e registradas.</p>
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+        </table>
+
+        <p style="margin:16px 0 0 0; text-align:center;">
+          <img src="https://static.wixstatic.com/media/e49aa9_97c028d454da499f83b7f9835598a7d6~mv2.png/v1/fill/w_709,h_398,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e49aa9_97c028d454da499f83b7f9835598a7d6~mv2.png" alt="SMART GAC - Sistema inteligente de monitoramento ambiental" width="716" height="402" style="max-width:100%; height:auto; border-radius:8px; display:block; margin:0 auto;" />
+        </p>
+      </td>
+    </tr>
+
+    <!-- DIVIDER -->
+    <tr>
+      <td style="padding:0 32px;">
+        <hr style="border:none; border-top:1px solid #d4edba; margin:0;" />
+      </td>
+    </tr>
+
+    <!-- ===== SECTION 2: Demandas e Oportunidades ===== -->
+    <tr>
+      <td style="padding:22px 32px 22px 32px;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:15px; font-weight:800; color:#1a4a2e; margin:0 0 14px 0;">Demandas e oportunidades</p>
+
+        <table width="100%" cellpadding="0" cellspacing="0" border="0">
+          <tr>
+            <td style="vertical-align:top; text-align:justify;">
+              <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0 0 12px 0; line-height:1.65;">
+                As mudanças exigem que os profissionais passem a dominar critérios técnicos de <strong>estabilização hidráulica de aquíferos</strong> em poços de monitoramento.
+              </p>
+              <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0; line-height:1.65;">
+                Nesse contexto, ganham relevância soluções operacionais, como <strong>checklists operacionais</strong>, modelos detalhados de relatórios de campo e sistemas ou plataformas digitais capazes de organizar dados, evidências e assegurar a rastreabilidade requerida pela nova norma.
+              </p>
+            </td>
+          </tr>
+        </table>
+
+        <!-- Highlight box -->
+        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;">
+          <tr>
+            <td style="background-color:#f0f9e8; border-left:4px solid #4caf50; border-radius:0 8px 8px 0; padding:13px 16px;">
+              <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#1a4a2e; margin:0; line-height:1.6; font-weight:700;">
+                💡 A Verdi Educação já preparou modelos de planilhas, relatórios e ferramentas de IA prontos para atender às novas exigências da NBR 15495-2.
+              </p>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <!-- DIVIDER -->
+    <tr>
+      <td style="padding:0 32px;">
+        <hr style="border:none; border-top:1px solid #d4edba; margin:0;" />
+      </td>
+    </tr>
+
+    <!-- ===== SECTION: Inteligência Artificial e IoT ===== -->
+    <tr>
+      <td style="padding:22px 32px 22px 32px;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:15px; font-weight:800; color:#1a4a2e; margin:0 0 14px 0;">Inteligência Artificial e IoT</p>
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0; line-height:1.65; text-align:justify;">
+          A IA e a Internet das Coisas (IoT) estão revolucionando o monitoramento ambiental. Algoritmos de aprendizado de máquina analisam grandes volumes de dados para prever o impacto ambiental de operações, identificar padrões em emissões de carbono e otimizar rotas logísticas, reduzindo o consumo de combustíveis. Sensores conectados permitem o monitoramento em tempo real de qualidade do ar, água e emissões de gases poluentes.
+        </p>
+        <p style="margin:16px 0 0 0; text-align:center;">
+          <img src="https://static.wixstatic.com/media/e49aa9_63a786208aa644a88e4d0375c7db2321~mv2.png/v1/fill/w_709,h_398,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/e49aa9_63a786208aa644a88e4d0375c7db2321~mv2.png" alt="SMART GAC - Sistema inteligente de monitoramento ambiental" width="716" height="402" style="max-width:100%; height:auto; border-radius:8px; display:block; margin:0 auto;" />
+        </p>
+      </td>
+    </tr>
+
+    <!-- DIVIDER -->
+    <tr>
+      <td style="padding:0 32px;">
+        <hr style="border:none; border-top:1px solid #d4edba; margin:0;" />
+      </td>
+    </tr>
+
+    <!-- ===== SECTION 3: Saiba Mais / Curso ===== -->
+    <tr>
+      <td style="padding:22px 32px 20px 32px; text-align:justify;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:15px; font-weight:800; color:#1a4a2e; margin:0 0 12px 0;">Domine o GAC na prática</p>
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:12.5px; color:#3a4a3a; margin:0 0 14px 0; line-height:1.65;">
+          O curso <strong>Introdução ao GAC com Inteligência Verdi</strong> aborda todas as etapas do gerenciamento — do Marco Legal ao Plano de Remediação — incluindo ferramentas de IA para geração de laudos, dashboards e análise de dados com <strong>30 horas de conteúdo prático</strong>.
+        </p>
+
+        <!-- Feature chips -->
+        <table cellpadding="0" cellspacing="0" border="0" style="margin-bottom:6px;">
+          <tr>
+            <td style="padding-right:8px; padding-bottom:8px;">
+              <span style="display:inline-block; background-color:#e8f5e2; border:1px solid #b8dda0; border-radius:999px; font-family:'Nunito',Arial,sans-serif; font-size:11px; font-weight:700; color:#1a4a2e; padding:4px 12px;">📚 30h Gravadas</span>
+            </td>
+            <td style="padding-right:8px; padding-bottom:8px;">
+              <span style="display:inline-block; background-color:#e8f5e2; border:1px solid #b8dda0; border-radius:999px; font-family:'Nunito',Arial,sans-serif; font-size:11px; font-weight:700; color:#1a4a2e; padding:4px 12px;">🤖 5 IAs Exclusivas</span>
+            </td>
+            <td style="padding-bottom:8px;">
+              <span style="display:inline-block; background-color:#e8f5e2; border:1px solid #b8dda0; border-radius:999px; font-family:'Nunito',Arial,sans-serif; font-size:11px; font-weight:700; color:#1a4a2e; padding:4px 12px;">🛠 Modelos Prontos</span>
+            </td>
+          </tr>
+        </table>
+
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:12px; color:#5a8a5a; margin:4px 0 0 0;">🗓 Turma disponível em <strong>Maio de 2026</strong></p>
+
+        <p style="margin:16px 0 0 0; text-align:center;">
+          <img src="https://static.wixstatic.com/media/e49aa9_c4876ce5ac64492e9ca74d7bb4e94ccf~mv2.png/v1/fill/w_691,h_388,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CURSOintrogac-infografico.png" alt="Introdução ao GAC - Infográfico do curso" width="716" height="402" style="max-width:100%; height:auto; border-radius:8px; display:block; margin:0 auto;" />
+        </p>
+      </td>
+    </tr>
+
+    <!-- ===== FOOTER CTA ===== -->
+    <tr>
+      <td style="background-color:#c8e6b0; padding:22px 32px; text-align:center;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:16px; font-weight:900; color:#1a4a2e; margin:0 0 6px 0;">Quer aprender mais?</p>
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:13px; color:#3a6e3a; margin:0 0 14px 0;">Acesse nosso site e garanta sua vaga no curso</p>
+        <a href="https://www.verdieducacao.com.br"
+           style="display:inline-block; background-color:#1a4a2e; color:#a8e063; font-family:'Nunito',Arial,sans-serif; font-size:14px; font-weight:800; text-decoration:none; padding:12px 32px; border-radius:999px; letter-spacing:0.03em;">
+          🌿 verdieducacao.com.br
+        </a>
+      </td>
+    </tr>
+
+    <!-- ===== FOOTER INFO ===== -->
+    <tr>
+      <td style="background-color:#1a4a2e; padding:16px 32px; text-align:center;">
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:11px; color:#a8e063; margin:0 0 5px 0; font-weight:700;">Verdi Educação — Formando profissionais ambientais do futuro</p>
+        <p style="font-family:'Nunito',Arial,sans-serif; font-size:10px; color:#6aaa6a; margin:0;">
+          Para cancelar sua inscrição, responda este e-mail com CANCELAR
+        </p>
+      </td>
+    </tr>
+
+  </table>
+  <!-- END CONTAINER -->
+
+</td>
+</tr>
+</table>
+</div>
+</body>
+</html>
